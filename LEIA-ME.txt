@@ -1,0 +1,24 @@
+COMO PEGAR O MOD PRONTO (sem instalar nada)
+
+1) Entre em github.com, crie uma conta (se nao tiver) e clique em "New repository". De qualquer nome e crie.
+2) No repositorio, clique em "uploading an existing file" e arraste TUDO que esta dentro desta pasta
+   (inclusive a pasta ".github"). Clique em "Commit changes".
+3) Clique na aba "Actions". Espere ficar verde (uns 5 a 10 minutos).
+4) Abra a execucao verde e, la embaixo em "Artifacts", baixe "mod-pronto". Dentro tem o arquivo .jar.
+5) Coloque esse .jar na pasta mods do Minecraft 1.12.2 (Forge), junto com o GeckoLib 1.12.2
+   (baixe em curseforge.com/minecraft/mc-mods/geckolib, versao 1.12.2).
+
+Se ficar VERMELHO: abra a execucao, copie o texto do erro e mande para o Claude.
+
+NO JOGO
+- Pegue os ovos no modo criativo (aba de ovos de spawn) ou espere elas nascerem.
+- Domar (da comida ate sair coracoes):
+  Herbivoras (Aesho, Ani, Demetyra): trigo, maca, cenoura, batata ou beterraba.
+  Carnivoras (Bazelii, Golgaroth, Kendyll, Mijusuima, Oxytalis, Volnoirve): carne crua ou peixe.
+  Reverbelle: so peixe (cru ou cozido).
+  Paru-Gama (onivora): carne crua, maca, cenoura ou pao.
+  Lactarim: nao come nada, entao nao da pra domar.
+- Depois de domada: clique com a mao vazia para sentar/levantar. Ela te segue e te defende.
+- Voam: Bazelii e Parugama. Nadam: Mijusuima (so na agua); Aesho, Kendyll e Reverbelle na superficie.
+- Aesho envenena. Kendyll da pisada em area e ruge (deixa jogadores lentos). Bazelii alterna 3 ataques.
+- Sons originais: Bazelii, Golgaroth, Lactarim, Mijusuima, Parugama, Reverbelle e o rugido do Kendyll.
